@@ -1,0 +1,26 @@
+{
+  "motion": {
+    "duration": {
+      "fast": { "$value": "180ms", "$type": "duration", "$extensions": { "packout": { "ios-seconds": 0.18 } } },
+      "base": { "$value": "240ms", "$type": "duration", "$extensions": { "packout": { "ios-seconds": 0.25, "ios-name": "medium" } } },
+      "slow": { "$value": "400ms", "$type": "duration", "$extensions": { "packout": { "ios-seconds": 0.40 } } }
+    },
+    "ease": {
+      "out":    { "$value": "cubic-bezier(0.2, 0.0, 0, 1)",     "$type": "cubicBezier", "$extensions": { "packout": { "platforms": ["web"] } } },
+      "in-out": { "$value": "cubic-bezier(0.4, 0.0, 0.2, 1)",   "$type": "cubicBezier", "$extensions": { "packout": { "platforms": ["web"] } } },
+      "spring": { "$value": "cubic-bezier(0.34, 1.56, 0.64, 1)","$type": "cubicBezier", "$extensions": { "packout": { "platforms": ["web"] } } }
+    },
+    "spring": {
+      "default": {
+        "$value": { "response": 0.35, "damping": 0.70 },
+        "$type": "spring",
+        "$extensions": { "packout": { "platforms": ["ios"], "ios-name": "spring" } }
+      },
+      "snappy": {
+        "$value": { "response": 0.25, "damping": 0.85 },
+        "$type": "spring",
+        "$extensions": { "packout": { "platforms": ["ios"], "ios-name": "springSnappy" } }
+      }
+    }
+  }
+}

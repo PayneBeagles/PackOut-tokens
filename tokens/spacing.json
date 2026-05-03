@@ -1,0 +1,9 @@
+{
+  "spacing": {
+    "x-small": { "$value": 4,  "$type": "dimension", "$extensions": { "packout": { "ios-name": "paddingXSmall" } } },
+    "small":   { "$value": 8,  "$type": "dimension", "$extensions": { "packout": { "ios-name": "paddingSmall"  } } },
+    "medium":  { "$value": 16, "$type": "dimension", "$extensions": { "packout": { "ios-name": "paddingMedium" } } },
+    "large":   { "$value": 24, "$type": "dimension", "$extensions": { "packout": { "ios-name": "paddingLarge"  } } },
+    "x-large": { "$value": 32, "$type": "dimension", "$extensions": { "packout": { "ios-name": "paddingXLarge" } } }
+  }
+}

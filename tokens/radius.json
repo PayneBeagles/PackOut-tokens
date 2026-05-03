@@ -1,0 +1,8 @@
+{
+  "radius": {
+    "small":   { "$value": 8,  "$type": "dimension", "$extensions": { "packout": { "ios-name": "cornerRadiusSmall"  } } },
+    "medium":  { "$value": 12, "$type": "dimension", "$extensions": { "packout": { "ios-name": "cornerRadiusMedium" } } },
+    "large":   { "$value": 20, "$type": "dimension", "$extensions": { "packout": { "ios-name": "cornerRadiusLarge"  } } },
+    "x-large": { "$value": 24, "$type": "dimension", "$extensions": { "packout": { "ios-name": "cornerRadiusXLarge" } } }
+  }
+}

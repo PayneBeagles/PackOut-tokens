@@ -1,0 +1,15 @@
+{
+  "name": "@packout/tokens",
+  "version": "0.1.0",
+  "description": "Design tokens source of truth for PackOut iOS, web, and (future) Android. PACK-42 Phase 1 — scaffold-only.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "tokens:build": "node build.js"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "devDependencies": {
+    "style-dictionary": "^5.4.0"
+  }
+}
