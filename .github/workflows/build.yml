@@ -1,0 +1,34 @@
+name: build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    name: tokens build + dist parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          run_install: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build tokens
+        run: pnpm tokens:build
+
+      - name: Verify dist/ matches committed artifacts
+        run: |
+          if ! git diff --exit-code dist/; then
+            echo "::error::dist/ is out of sync with tokens/*.json. Run 'pnpm tokens:build' locally and commit the regenerated dist/ files." >&2
+            exit 1
+          fi
