@@ -1,3 +1,15 @@
+# ⚠️ This repo is archived
+
+PackOut development has moved to the monorepo at **[PayneBeagles/PackOut-app](https://github.com/PayneBeagles/PackOut-app)**. The token sources that lived here continue at the `tokens/` subtree of that repo — file paths and git history were preserved via `git subtree add`, so existing commit hashes still resolve and `git log --follow` traces back through this repo's history. Edit `tokens/tokens/*.json` in the monorepo, run `pnpm tokens:build`, and the regenerated `dist/{ios,web,android}/` artifacts get re-vendored into the consumer subtrees (`PackOut/` and `web/`) — the `tokens.yml` workflow at the monorepo root gates parity.
+
+The canonical pre-monorepo final state on this repo is tag **`pre-monorepo-v1`** at SHA `8041ffdd97106cf706702191cd1f91e8b9660d8d`.
+
+See [PACK-116](https://packout.atlassian.net/browse/PACK-116) for the migration context and [PACK-126](https://packout.atlassian.net/browse/PACK-126) for the cutover record.
+
+This repo remains readable for historical reference. Issues, PRs, and commits still resolve at their original URLs.
+
+---
+
 # @packout/tokens
 
 Single source of truth for PackOut design tokens. Style Dictionary v5 reads
